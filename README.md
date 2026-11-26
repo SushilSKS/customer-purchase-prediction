@@ -34,3 +34,33 @@ python3 -m uvicorn api:app --reload
 ## Run Tests
 
 python3 -m pytest test_api.py -v
+
+## Getting Started
+
+### 1. Install dependencies
+
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+### 2. Train the model
+
+```bash
+python3 train.py
+```
+
+This generates `customer_purchase_model.joblib`.
+
+### 3. Start the API
+
+```bash
+python3 -m uvicorn api:app --reload
+```
+
+API documentation: http://127.0.0.1:8000/docs
+
+### 4. Run automated tests
+
+```bash
+python3 -m pytest test_api.py -v
+```
